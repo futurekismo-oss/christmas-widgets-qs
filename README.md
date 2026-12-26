@@ -1,2 +1,6 @@
-# christmas-widgets-qs
-A collection of christmas themed widgets written in quickshell
+# Quickshell Christmas Widgets
+
+Available Widgets:
+- Snow falling widget: ./snow-falling
+
+[!snow-falling](./snowfalling/showcase.gif)
